@@ -65,23 +65,23 @@ Desenvolver um sistema web leve em Python (com Streamlit e SQLite), rodando em r
 # links dos protótipos
 https://docs.google.com/document/d/1bockSs1NxKfq03jrBzip6TgETQ2Hat0MFk7Qs6IlLcE/edit?usp=sharing
 
-# Repositorio da Landing Page
+# Repositório da Landing Page
 https://github.com/Deyvid333/Atividade-Integrada-Grupo04-Landing-page
 
 # levantamentos de requiitos
-# Software
+# Python
 * Requisitos funcionais
-[[https://docs.google.com/document/d/1PlioxR3nxUemgb2hZsqcI2RViw1EgvuJ/edit](https://docs.google.com/document/d/1PlioxR3nxUemgb2hZsqcI2RViw1EgvuJ/edit?usp=sharing&ouid=118158459684752374556&rtpof=true&sd=true)](https://docs.google.com/document/d/1PlioxR3nxUemgb2hZsqcI2RViw1EgvuJ/edit?usp=sharing&ouid=118158459684752374556&rtpof=true&sd=true)
+[[[https://docs.google.com/document/d/1PlioxR3nxUemgb2hZsqcI2RViw1EgvuJ/edit](https://docs.google.com/document/d/1PlioxR3nxUemgb2hZsqcI2RViw1EgvuJ/edit?usp=sharing&ouid=118158459684752374556&rtpof=true&sd=true)](https://docs.google.com/document/d/1PlioxR3nxUemgb2hZsqcI2RViw1EgvuJ/edit?usp=sharing&ouid=118158459684752374556&rtpof=true&sd=true)](https://drive.google.com/file/d/1XY1Nq68v0pBkp0e01k_IO8fVZtlYoDdF/view)
 * Requisitos não funcionais
-[https://docs.google.com/document/d/1ei88qu-jAL8vgZwMDTffz76qO3IF4_EF/edit?usp=sharing&ouid=118158459684752374556&rtpof=true&sd=true](https://docs.google.com/document/d/1ei88qu-jAL8vgZwMDTffz76qO3IF4_EF/edit?usp=sharing&ouid=118158459684752374556&rtpof=true&sd=true)
+[[https://docs.google.com/document/d/1ei88qu-jAL8vgZwMDTffz76qO3IF4_EF/edit?usp=sharing&ouid=118158459684752374556&rtpof=true&sd=true](https://docs.google.com/document/d/1ei88qu-jAL8vgZwMDTffz76qO3IF4_EF/edit?usp=sharing&ouid=118158459684752374556&rtpof=true&sd=true)](https://drive.google.com/file/d/14h1XMFMSeifDkYxWp5coPXmxbqdQTIJm/view)
 * Regras de Negócio
-[https://docs.google.com/document/d/1JlpX4Bheyf8nH5ZLgDaBBCJUIlHeVkWT/edit](https://docs.google.com/document/d/1JlpX4Bheyf8nH5ZLgDaBBCJUIlHeVkWT/edit?usp=sharing&ouid=118158459684752374556&rtpof=true&sd=true)
-
+[[https://docs.google.com/document/d/1JlpX4Bheyf8nH5ZLgDaBBCJUIlHeVkWT/edit](https://docs.google.com/document/d/1JlpX4Bheyf8nH5ZLgDaBBCJUIlHeVkWT/edit?usp=sharing&ouid=118158459684752374556&rtpof=true&sd=true)
+](https://drive.google.com/file/d/1z2Wl10mTo9bwLpbYCJRHwHjk9LPMnlgE/view)
 # landingpage
 * Requisitos funcionais
-[https://docs.google.com/document/d/11lneZRuHjyKVcSoGDmfX9ewN5HGER13L/edit](https://docs.google.com/document/d/11lneZRuHjyKVcSoGDmfX9ewN5HGER13L/edit?usp=sharing&ouid=118158459684752374556&rtpof=true&sd=true)
+[[https://docs.google.com/document/d/11lneZRuHjyKVcSoGDmfX9ewN5HGER13L/edit](https://docs.google.com/document/d/11lneZRuHjyKVcSoGDmfX9ewN5HGER13L/edit?usp=sharing&ouid=118158459684752374556&rtpof=true&sd=true)
 * Requisitos não funcionais
-https://docs.google.com/document/d/1V4H4OQufnczN5mXa3WiEXKg_7yAvvDVg/edit?usp=sharing&ouid=118158459684752374556&rtpof=true&sd=true
+https://drive.google.com/file/d/1SbPxjkVZ6kXTV_WJvFGJ351Y2ITLeovp/view
 * Regras de Negócio
-https://docs.google.com/document/d/1V4H4OQufnczN5mXa3WiEXKg_7yAvvDVg/edit
+[https://docs.google.com/document/d/1V4H4OQufnczN5mXa3WiEXKg_7yAvvDVg/edit](https://drive.google.com/file/d/1do7Yk06BI9DNaH1hftgAte7LmRZ-ur8t/view)
 
