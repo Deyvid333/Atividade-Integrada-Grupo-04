@@ -69,7 +69,7 @@ https://docs.google.com/document/d/1bockSs1NxKfq03jrBzip6TgETQ2Hat0MFk7Qs6IlLcE/
 https://github.com/Deyvid333/Atividade-Integrada-Grupo04-Landing-page
 
 # levantamentos de requisitos
-# Python
+** Python **
 * Requisitos funcionais
 [[[https://docs.google.com/document/d/1PlioxR3nxUemgb2hZsqcI2RViw1EgvuJ/edit](https://docs.google.com/document/d/1PlioxR3nxUemgb2hZsqcI2RViw1EgvuJ/edit?usp=sharing&ouid=118158459684752374556&rtpof=true&sd=true)](https://docs.google.com/document/d/1PlioxR3nxUemgb2hZsqcI2RViw1EgvuJ/edit?usp=sharing&ouid=118158459684752374556&rtpof=true&sd=true)](https://drive.google.com/file/d/1XY1Nq68v0pBkp0e01k_IO8fVZtlYoDdF/view)
 * Requisitos não funcionais
