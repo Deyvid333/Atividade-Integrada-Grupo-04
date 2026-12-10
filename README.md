@@ -68,6 +68,9 @@ https://docs.google.com/document/d/1bockSs1NxKfq03jrBzip6TgETQ2Hat0MFk7Qs6IlLcE/
 # Repositório da Landing Page
 https://github.com/Deyvid333/Atividade-Integrada-Grupo04-Landing-page
 
+# Repositório Python
+https://github.com/Deyvid333/sistema-python-tigela-roxa-atividade-integrada-grupo04.git
+
 # levantamentos de requisitos
 # Python 
 * Requisitos funcionais
