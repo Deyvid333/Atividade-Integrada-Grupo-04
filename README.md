@@ -93,6 +93,8 @@ https://drive.google.com/file/d/1SbPxjkVZ6kXTV_WJvFGJ351Y2ITLeovp/view
 
 # Requesitos de redes
 (não funcionais)https://docs.google.com/document/d/1kYLXjCuUgoHpjaFoqRKRM-iIMQCIohHk/edit?usp=drive_link&ouid=111922013829379943585&rtpof=true&sd=true
+
 (funcionais)https://docs.google.com/document/d/1-UB1FFdq6fJmd4utM6vBCQPEYla6PfO-/edit?usp=drive_link&ouid=111922013829379943585&rtpof=true&sd=true
+
 (regra de negocio)https://docs.google.com/document/d/1i00k2CPYH83JKnIuy0UDYzOzLAThnpIK/edit?usp=drive_link&ouid=111922013829379943585&rtpof=true&sd=true
 
