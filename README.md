@@ -65,6 +65,9 @@ Desenvolver um sistema web leve em Python (com Streamlit e SQLite), rodando em r
 # links dos protótipos
 https://docs.google.com/document/d/1bockSs1NxKfq03jrBzip6TgETQ2Hat0MFk7Qs6IlLcE/edit?usp=sharing
 
+# Relatorio de infraestrutura
+(docker)https://docs.google.com/document/d/1ESKV3eCn-xJUT_3L7Gt-0ieFBC9NnI_g/edit?usp=drive_link&ouid=111922013829379943585&rtpof=true&sd=true
+
 # Repositório da Landing Page
 https://github.com/Deyvid333/Atividade-Integrada-Grupo04-Landing-page
 
@@ -87,4 +90,9 @@ https://github.com/Deyvid333/sistema-python-tigela-roxa-atividade-integrada-grup
 https://drive.google.com/file/d/1SbPxjkVZ6kXTV_WJvFGJ351Y2ITLeovp/view
 * Regras de Negócio
 [https://docs.google.com/document/d/1V4H4OQufnczN5mXa3WiEXKg_7yAvvDVg/edit](https://drive.google.com/file/d/1do7Yk06BI9DNaH1hftgAte7LmRZ-ur8t/view)
+
+# Requesitos de redes
+(não funcionais)https://docs.google.com/document/d/1kYLXjCuUgoHpjaFoqRKRM-iIMQCIohHk/edit?usp=drive_link&ouid=111922013829379943585&rtpof=true&sd=true
+(funcionais)https://docs.google.com/document/d/1-UB1FFdq6fJmd4utM6vBCQPEYla6PfO-/edit?usp=drive_link&ouid=111922013829379943585&rtpof=true&sd=true
+(regra de negocio)https://docs.google.com/document/d/1i00k2CPYH83JKnIuy0UDYzOzLAThnpIK/edit?usp=drive_link&ouid=111922013829379943585&rtpof=true&sd=true
 
