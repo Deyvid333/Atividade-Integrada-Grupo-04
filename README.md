@@ -100,3 +100,8 @@ https://drive.google.com/file/d/1SbPxjkVZ6kXTV_WJvFGJ351Y2ITLeovp/view
 
 # "Cronograma"
 https://docs.google.com/document/d/1we3kvP44poO2HluvZZNnqYdtXWJk4MaRlF8zqf80ff8/edit?tab=t.0#heading=h.immmrah8abfw
+
+Vídeo pich
+O Vídeo foi gravado em casa e devido a problemas técnicos(na escola) não conseguimos mostrar o Ari e o sop
+
+https://youtu.be/G96o2M8J1AE
